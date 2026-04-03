@@ -1,6 +1,6 @@
 # Heart Attack Analysis
 
-Saya melakukan analisis pada dataset yang berisi faktor yang berkemungkinan memicu serangan jantung. Pertama, saya mengimpor dataset untuk dibersihkan menggunakan pandas. Saya mengisi value untuk beberapa setiap baris yang kosong dan mengubah data binary (1 / 0) menjadi ("Yes" / "No"), kemudian mengunduh data yang sudah dibersihkan sebagai data baru.
+Saya melakukan analisis pada dataset yang berisi faktor yang berkemungkinan memicu serangan jantung. Pertama, saya mengimpor dataset untuk dibersihkan menggunakan pandas. Saya mengisi value untuk beberapa setiap baris yang kosong dan mengubah data binary (1 / 0) menjadi ("Yes" / "No"), kemudian mengunduh data yang sudah dibersihkan sebagai data baru. Mohon maaf, saya tidak bisa mengunggah dataset ke github dikarenakan ukuran yang terlalu besar.
 
 ![Screenshot](images/filldata.png)
 ![Screenshot](images/convertdata.png)
